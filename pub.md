@@ -33,6 +33,7 @@ permalink: /pub/
 - **R. Schäfer**  <br>
   *PyGFMC: GPU-accelerated Green’s Function Monte Carlo*  
   Submitted to SciPost Phys. Codebases  
+  [arXiv:arXiv:2611.37982 (2026)](https://arxiv.org/html/2611.37982v1)
   [PyGFMC repository](https://github.com/robin-schaefer/PyGFMC) and [PyGFMC documentation](https://robin-schaefer.github.io/PyGFMC/)
 
 - A. Jose Palliyan, ..., **R. Schäfer**, A. Maljuk, B. Lake  <br>
