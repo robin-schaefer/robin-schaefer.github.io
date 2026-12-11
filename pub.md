@@ -26,6 +26,10 @@ permalink: /pub/
 
 ### 2026
 
+- **R. Schäfer**, I. Hagymási, R. R. P. Singh, M. J. P. Gingras, J. Reuther  <br>
+  *Hexagonal Ground States of Spin-1/2 XXZ Pyrochlore Antiferromagnets: Implications for Cerium-based Dipolar-Octupolar Pyrochlores*  
+  [arXiv:2612.15644 (2026)](https://arxiv.org/abs/2612.15644)
+
 - B. Yuan, M. Powell, X. Liu, J. Ni, E. Smith, **R. Schäfer** et al.  <br>
   *Magnetic diffuse scattering study of the dipolar-octupolar pyrochlore Ce\\(_2\\)Sn\\(_2\\)O\\(_7\\)*  
   [Phys. Rev. B 114, 154419 (2026)](https://journals.aps.org/prb/abstract/10.1103/zz5z-gzzt) --- **Editor's Suggestion**
@@ -33,7 +37,7 @@ permalink: /pub/
 - **R. Schäfer**  <br>
   *PyGFMC: GPU-accelerated Green’s Function Monte Carlo*  
   Submitted to SciPost Phys. Codebases  
-  [arXiv:arXiv:2611.37982 (2026)](https://arxiv.org/html/2611.37982v1)
+  [arXiv:2611.37982 (2026)](https://arxiv.org/abs/2611.37982)  
   [PyGFMC repository](https://github.com/robin-schaefer/PyGFMC) and [PyGFMC documentation](https://robin-schaefer.github.io/PyGFMC/)
 
 - A. Jose Palliyan, ..., **R. Schäfer**, A. Maljuk, B. Lake  <br>
